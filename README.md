@@ -8,6 +8,10 @@
 
 ## 一、总流程
 
+![总览](./docs/images/overview.png)
+
+> 每个阶段的图解见 [docs/图解.md](./docs/图解.md)。
+
 > 优化后的流程见 [00-复盘与优化.md](./00-复盘与优化.md)：把决策前置，设三个锁定点。
 
 ```
@@ -30,11 +34,17 @@
 | [07-轻量版-商单小作品.md](./07-轻量版-商单小作品.md) | 1–2 天的轻量流程 |
 
 引导 Skill（给 Agent 用）：
+
+![协作方式](./docs/images/collaboration.png)
+
 - 主导：[skills/ip-game-pv-guide](./skills/ip-game-pv-guide/SKILL.md)，负责调度、锁定节点、验收、进度
 - 分段：[pv-00-brief](./skills/pv-00-brief/SKILL.md) · [pv-01-script](./skills/pv-01-script/SKILL.md) · [pv-02-lyrics](./skills/pv-02-lyrics/SKILL.md) · [pv-03-music](./skills/pv-03-music/SKILL.md) · [pv-04-footage](./skills/pv-04-footage/SKILL.md) · [pv-05-edit](./skills/pv-05-edit/SKILL.md) · [pv-06-brand](./skills/pv-06-brand/SKILL.md) · [pv-07-cover](./skills/pv-07-cover/SKILL.md) · [pv-08-release](./skills/pv-08-release/SKILL.md)
 - 每个分段完成后提交【阶段报告】，主导验收通过才进入下一阶段
 
 自进化：
+
+![自进化系统](./docs/images/evolution.png)
+
 - [skills/pv-evolve](./skills/pv-evolve/SKILL.md)：读取运行记录、反馈、Issues，按证据门槛生成修改提案，经批准后合入
 - [evolution/](./evolution/)：运行记录与反馈收件箱 ｜ [CHANGELOG.md](./CHANGELOG.md) ｜ 当前版本见 [VERSION](./VERSION)
 - 外部建议：在 GitHub Issues 用「改进建议」「踩坑报告」模板提交

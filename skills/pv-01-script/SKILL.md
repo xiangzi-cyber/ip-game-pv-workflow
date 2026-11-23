@@ -5,6 +5,9 @@ description: PV 前期·结构脚本：按目标时长做节拍表与时长预�
 
 # 阶段 1 · 结构脚本（Beat Sheet & Shot List）
 
+![阶段图解](../../docs/images/stage-01.png)
+
+
 > 分段 Skill，由主导「ip-game-pv-guide」调度，也可单独使用。
 > 开始前读取项目文件夹的 `PV进度.md`，以前序阶段的锁定结论为输入；只做本阶段职责内的事。
 > 经验依据见仓库 `00-复盘与优化.md` 及对应专题文档。

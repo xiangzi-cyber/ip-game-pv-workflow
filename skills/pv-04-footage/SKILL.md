@@ -5,6 +5,9 @@ description: PV 制作·素材采集：按镜头需求清单采集 AI 视频、�
 
 # 阶段 4 · 素材采集（Acquisition & Logging）
 
+![阶段图解](../../docs/images/stage-04.png)
+
+
 > 分段 Skill，由主导「ip-game-pv-guide」调度，也可单独使用。
 > 开始前读取项目文件夹的 `PV进度.md`，以前序阶段的锁定结论为输入；只做本阶段职责内的事。
 > 经验依据见仓库 `00-复盘与优化.md` 及对应专题文档。

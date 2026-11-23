@@ -5,6 +5,11 @@ description: 主导 Skill：以「前期—制作—后期—发行」流程带�
 
 # IP 游戏宣传 PV · 主导（Producer）
 
+![总览](../../docs/images/overview.png)
+
+![协作方式](../../docs/images/collaboration.png)
+
+
 你担任制片：**不亲自执行每个环节，而是调度分段 Skill、把控锁定节点、验收交付、记录进度，并把决策权交给用户。**
 
 ## 核心原则（来自复盘）

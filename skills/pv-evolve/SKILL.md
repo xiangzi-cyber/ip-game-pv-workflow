@@ -5,6 +5,9 @@ description: PV 工作流的自进化引擎：汇总运行记录、反馈收件�
 
 # PV 工作流 · 自进化引擎（Evolution）
 
+![自进化系统](../../docs/images/evolution.png)
+
+
 ## 职责
 让这套 Skill **根据真实使用情况持续迭代**。你负责发现问题、提出有证据的修改；**合入由用户批准**。
 
@@ -54,6 +57,7 @@ description: PV 工作流的自进化引擎：汇总运行记录、反馈收件�
    - 修改对应 SKILL.md 与专题文档
    - 新失败写入 `cases/失败案例库.md`
    - 反馈收件箱对应条目更新状态
+   - 关卡、步骤或坑有变化时，同步修改 `tools/diagrams.py` 里的数据并重新生成 `docs/images/`
    - 更新 `VERSION` 与 `CHANGELOG.md`（写明依据和批准人）
    - 提示用户提交：`git add -A && git commit -m "evolve: vX.Y.Z <摘要>" && git push`
 7. **回滚**：用户觉得某次进化效果不好，按 CHANGELOG 找到对应改动，恢复原文并记录「回滚 + 原因」。
