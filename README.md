@@ -56,6 +56,26 @@
 
 ---
 
+## 图解
+
+<table>
+<tr><td><img src="./docs/images/stage-00.png" width="300"><br>0 立项简报</td><td><img src="./docs/images/stage-01.png" width="300"><br>1 结构脚本</td><td><img src="./docs/images/stage-02.png" width="300"><br>2 歌词</td></tr>
+<tr><td><img src="./docs/images/stage-03.png" width="300"><br>3 音乐</td><td><img src="./docs/images/stage-04.png" width="300"><br>4 素材采集</td><td><img src="./docs/images/stage-05.png" width="300"><br>5 剪辑</td></tr>
+<tr><td><img src="./docs/images/stage-06.png" width="300"><br>6 品牌包装</td><td><img src="./docs/images/stage-07.png" width="300"><br>7 封面</td><td><img src="./docs/images/stage-08.png" width="300"><br>8 交付与发行</td></tr>
+</table>
+
+### IP 视频导演（ip-video-prompt）
+
+![IP 视频工作流程](./docs/images/ipv-1-flow.png)
+
+<table>
+<tr><td><img src="./docs/images/ipv-2-text-safety.png" width="460"><br>文字安全：不画带字的东西</td><td><img src="./docs/images/ipv-3-editability.png" width="460"><br>可剪辑性：PV 只用其中几秒</td></tr>
+</table>
+
+> 点图片可看大图。全部图解集中在 [docs/图解.md](./docs/图解.md)。
+
+---
+
 ## 二、第 0 步：备料（开工前必须想清楚）
 
 | 项目 | 叠叠鸭的答案 | 为什么重要 |
