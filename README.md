@@ -8,26 +8,31 @@
 
 ## 一、总流程
 
+> 优化后的流程见 [00-复盘与优化.md](./00-复盘与优化.md)：把决策前置，设三个锁定点。
+
 ```
-0 备料 → 1 歌词 → 2 音乐 → 3 素材与实机镜头 → 4 剪辑与品牌包装 → 5 封面 → 6 发布与宣发
-                                                                      ↘ 网站版 / 交付开发
+前期：0 立项简报 → 1 结构脚本 →【脚本锁定】
+制作：2 歌词 → 3 音乐【音乐锁定】 ∥ 4 素材采集
+后期：5 剪辑【画面锁定】→ 6 品牌包装 ∥ 7 封面
+发行：8 交付与发行 → 复盘
 ```
 
-| 步骤 | 文档 | 主要工具 | 这次花的时间 |
-|---|---|---|---|
-| 0 备料 | 本页「二」 | 我自己 | 半天 |
-| 1 歌词 | [01-歌词与主题曲.md](./01-歌词与主题曲.md) | 豆包（初稿）、Claude（审稿） | 1 天，3 轮 |
-| 2 音乐 | [02-音乐生成与后期.md](./02-音乐生成与后期.md) | Suno / Mureka、Claude（后期） | 1 天 |
-| 3 素材 | [03-素材与实机镜头.md](./03-素材与实机镜头.md) | H3（AI 视频）、Codex + Remotion（实机）、录屏 | 2 天 |
-| 4 剪辑 | [04-剪辑结构与品牌包装.md](./04-剪辑结构与品牌包装.md) | Claude（ffmpeg + PIL）、剪辑指导 | 2 天，约 10 个版本 |
-| 5 封面 | [05-封面.md](./05-封面.md) | Codex / 自己做 | 半天 |
-| 6 发布 | [06-发布与宣发.md](./06-发布与宣发.md) | B 站、推特、微信群 | 半天 |
-| 轻量版 | [07-轻量版-商单小作品.md](./07-轻量版-商单小作品.md) | 同上，砍掉一半 | 1–2 天 |
+| 专题文档 | 内容 |
+|---|---|
+| [00-复盘与优化.md](./00-复盘与优化.md) | 返工源、关键成功因素、优化后的流程 |
+| [cases/失败案例库.md](./cases/失败案例库.md) | **核心**：每条关卡背后的真实失败，持续追加 |
+| [01-歌词与主题曲.md](./01-歌词与主题曲.md) | 歌词经验、豆包模板、评审问法 |
+| [02-音乐生成与后期.md](./02-音乐生成与后期.md) | 平台选择、prompt、混音、节拍剪辑、音效 |
+| [03-素材与实机镜头.md](./03-素材与实机镜头.md) | AI 视频、实机演绎、实录 |
+| [04-剪辑结构与品牌包装.md](./04-剪辑结构与品牌包装.md) | 90 秒结构、品牌规范、字幕、署名 |
+| [05-封面.md](./05-封面.md) | 封面规格与筛选 |
+| [06-发布与宣发.md](./06-发布与宣发.md) | 投稿、宣发、网站版 |
+| [07-轻量版-商单小作品.md](./07-轻量版-商单小作品.md) | 1–2 天的轻量流程 |
 
 引导 Skill（给 Agent 用）：
-- 主导：[skills/ip-game-pv-guide](./skills/ip-game-pv-guide/SKILL.md)，负责调度、验收、记进度
-- 分段：[pv-00-prep](./skills/pv-00-prep/SKILL.md) · [pv-01-lyrics](./skills/pv-01-lyrics/SKILL.md) · [pv-02-music](./skills/pv-02-music/SKILL.md) · [pv-03-footage](./skills/pv-03-footage/SKILL.md) · [pv-04-edit-brand](./skills/pv-04-edit-brand/SKILL.md) · [pv-05-cover](./skills/pv-05-cover/SKILL.md) · [pv-06-publish](./skills/pv-06-publish/SKILL.md)
-- 每个分段做完交一份【阶段报告】，主导核对关卡通过才进入下一段
+- 主导：[skills/ip-game-pv-guide](./skills/ip-game-pv-guide/SKILL.md)，负责调度、锁定节点、验收、进度
+- 分段：[pv-00-brief](./skills/pv-00-brief/SKILL.md) · [pv-01-script](./skills/pv-01-script/SKILL.md) · [pv-02-lyrics](./skills/pv-02-lyrics/SKILL.md) · [pv-03-music](./skills/pv-03-music/SKILL.md) · [pv-04-footage](./skills/pv-04-footage/SKILL.md) · [pv-05-edit](./skills/pv-05-edit/SKILL.md) · [pv-06-brand](./skills/pv-06-brand/SKILL.md) · [pv-07-cover](./skills/pv-07-cover/SKILL.md) · [pv-08-release](./skills/pv-08-release/SKILL.md)
+- 每个分段完成后提交【阶段报告】，主导验收通过才进入下一阶段
 
 模板：
 - [templates/Codex任务卡模板.md](./templates/Codex任务卡模板.md)
