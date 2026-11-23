@@ -39,6 +39,7 @@
 
 - 主导：[skills/ip-game-pv-guide](./skills/ip-game-pv-guide/SKILL.md)，负责调度、锁定节点、验收、进度
 - 分段：[pv-00-brief](./skills/pv-00-brief/SKILL.md) · [pv-01-script](./skills/pv-01-script/SKILL.md) · [pv-02-lyrics](./skills/pv-02-lyrics/SKILL.md) · [pv-03-music](./skills/pv-03-music/SKILL.md) · [pv-04-footage](./skills/pv-04-footage/SKILL.md) · [pv-05-edit](./skills/pv-05-edit/SKILL.md) · [pv-06-brand](./skills/pv-06-brand/SKILL.md) · [pv-07-cover](./skills/pv-07-cover/SKILL.md) · [pv-08-release](./skills/pv-08-release/SKILL.md)
+- 工具 Skill：[ip-video-prompt](./skills/ip-video-prompt/SKILL.md)，IP 故事 → 分镜 → H3 视频提示词（可单独使用，素材阶段调用）
 - 每个分段完成后提交【阶段报告】，主导验收通过才进入下一阶段
 
 自进化：
