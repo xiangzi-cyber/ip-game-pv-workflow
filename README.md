@@ -24,6 +24,11 @@
 | 6 发布 | [06-发布与宣发.md](./06-发布与宣发.md) | B 站、推特、微信群 | 半天 |
 | 轻量版 | [07-轻量版-商单小作品.md](./07-轻量版-商单小作品.md) | 同上，砍掉一半 | 1–2 天 |
 
+引导 Skill（给 Agent 用）：
+- 主导：[skills/ip-game-pv-guide](./skills/ip-game-pv-guide/SKILL.md)，负责调度、验收、记进度
+- 分段：[pv-00-prep](./skills/pv-00-prep/SKILL.md) · [pv-01-lyrics](./skills/pv-01-lyrics/SKILL.md) · [pv-02-music](./skills/pv-02-music/SKILL.md) · [pv-03-footage](./skills/pv-03-footage/SKILL.md) · [pv-04-edit-brand](./skills/pv-04-edit-brand/SKILL.md) · [pv-05-cover](./skills/pv-05-cover/SKILL.md) · [pv-06-publish](./skills/pv-06-publish/SKILL.md)
+- 每个分段做完交一份【阶段报告】，主导核对关卡通过才进入下一段
+
 模板：
 - [templates/Codex任务卡模板.md](./templates/Codex任务卡模板.md)
 - [templates/发布检查清单.md](./templates/发布检查清单.md)
