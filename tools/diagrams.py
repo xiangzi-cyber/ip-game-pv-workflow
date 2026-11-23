@@ -252,3 +252,43 @@ box(im,60,760,880,260,fill=(255,250,215),title="生成前",tcol=(150,110,0),item
 box(im,980,760,880,260,fill=LIGHT,title="生成后：素材日志",items=["可用区间 · 废弃区间及原因","与故事是否一致","建议用在 PV 的哪个镜头"],size=30)
 footer(im); save(im,"ipv-3-editability")
 print("ipv done")
+
+# ===== ip-promo-cards =====
+im=canvas(); header(im,"宣传卡片 · 一套素材用三处","ip-promo-cards　｜　品牌套件 + IP 形象 + 游戏内容 → 选模板 → 生成 → 校对 → 多用途导出","工具",PH["系统"]); d=ImageDraw.Draw(im)
+ins=[("品牌套件","色值唯一来源"),("IP 形象","参考图 #1"),("游戏内容库","只用已实现的玩法")]
+for i,(t,s_) in enumerate(ins):
+    y=220+i*130; P=panel(330,105,fill=LIGHT,r=22,border=4,shadow=7); im.alpha_composite(P,(60,y))
+    d.text((225,y+36),t,font=font(ZC,34),fill=PUR,anchor="mm"); d.text((225,y+76),s_,font=font(ZC,24),fill=INK,anchor="mm")
+arrow(d,402,415,470,415,w=9,head=22)
+mid=[("1 选模板","按用途：是什么 / 有什么不同 / 怎么玩"),("2 写提示词","品牌规范照抄 · 文案 ≤5 块 · 亮暗两版"),("3 生成筛选","每个模板 2 轮，每轮 2–4 张"),("4 逐张校对","逐字 · 事实 · 品牌 · 安全 · 缩略图")]
+for i,(t,s_) in enumerate(mid):
+    y=220+i*100; P=panel(820,82,fill=WHITE,r=20,border=4,shadow=6); im.alpha_composite(P,(480,y))
+    d.text((510,y+41),t,font=font(ZC,32),fill=PUR,anchor="lm"); mtext(d,(700,y+24),s_,26,INK)
+arrow(d,1312,415,1380,415,w=9,head=22)
+outs=[("PV 素材","片名卡 · 玩法卡\n另备少字版做动画",(255,236,200)),("封面","小红书 3:4\nB 站 16:9 重新构图",(255,250,215)),("图文宣传","小红书 / 推特\n轮播图",(225,245,230))]
+for i,(t,s_,fc) in enumerate(outs):
+    y=220+i*130; P=panel(480,110,fill=fc,r=22,border=4,shadow=7); im.alpha_composite(P,(1390,y))
+    d.text((1420,y+30),t,font=font(ZC,34),fill=ORA,anchor="lm")
+    for j,l in enumerate(s_.split("\n")): d.text((1600,y+30+j*40),l,font=font(ZC,24),fill=INK,anchor="lm")
+box(im,60,650,900,370,fill=(255,228,228),title="三条最容易翻车的规则",tcol=RED,items=["色值只从品牌套件复制，不在提示词里另写一套（F18）","小字容易错：步骤、命令、参数交给后期排版","教程卡只写步骤名，不出现真实 token 和账号"],bullet="!",size=29)
+box(im,1000,650,860,370,fill=(255,250,215),title="关卡",tcol=(150,110,0),items=["覆盖三类：是什么 / 不同点 / 怎么玩","每张通过校对清单","导出全部规格（含 PV 少字版）","用户确认入选"],bullet="✓",size=29)
+footer(im); save(im,"cards-1-flow")
+
+im=canvas(); header(im,"宣传卡片 · 怎么选模板","先想清楚这张卡要讲什么，再选版式（方法来自塔塔的小红书封面模板库）","工具",PH["系统"]); d=ImageDraw.Draw(im)
+tpl=[("VS 对决型","两种模式对比","真人 90 秒 vs Agent 180 秒","封面 · 图文首图",ORA),
+     ("产品首发型","首次亮相、IP 介绍","追不上的鸭子，成了主角","PV 片名卡 · 封面",PUR),
+     ("信息增量型","核心参数、数据","双赛道参数对比","图文内页",TEAL),
+     ("标签墙型","特色关键词","追鸭 · 风暴收缩 · 发光井盖","PV 玩法卡 · 图文",GRN),
+     ("清单型","步骤、流程","我的 Agent 接入 3 步","图文教程 · PV 玩法卡",(200,80,150))]
+hdr=[("模板",60,330),("适合讲什么",410,380),("叠叠鸭例子",810,560),("主要用途",1390,470)]
+for t,x,w in hdr:
+    P=panel(w,70,fill=INK,r=18,border=4,shadow=5); im.alpha_composite(P,(x,210)); d.text((x+w/2,245),t,font=font(ZC,32),fill=WHITE,anchor="mm")
+for i,(a,b,c,e,col) in enumerate(tpl):
+    y=305+i*120
+    for (t,x,w),txt,fc in zip(hdr,(a,b,c,e),(col,LIGHT,WHITE,(255,250,215))):
+        P=panel(w,96,fill=fc,r=18,border=4,shadow=5); im.alpha_composite(P,(x,y))
+        d.text((x+w/2,y+48),txt,font=font(ZC,34 if x==60 else 30),fill=WHITE if x==60 else INK,anchor="mm")
+d.text((960,935),"每次至少做 3 张：产品首发型 + 对比或标签墙型 + 清单型",font=font(ZC,36),fill=PUR,anchor="mm")
+d.text((960,990),"覆盖「是什么 / 有什么不同 / 怎么玩」",font=font(ZC,30),fill=INK,anchor="mm")
+footer(im); save(im,"cards-2-templates")
+print("cards done")
