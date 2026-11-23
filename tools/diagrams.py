@@ -9,7 +9,7 @@ def canvas():
     return im
 
 DJ="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-SYM=set("✓✗→≤–")
+SYM=set("✓✗→≤≥–")
 def mtext(d,xy,txt,size,fill,anchor=None):
     f1=font(ZC,size); f2=font(DJ,int(size*0.9))
     if anchor=="mm":
@@ -198,3 +198,57 @@ for a,b in pairs:
 box(im,700,470,520,250,fill=(255,228,228),title="底线：只能加严",tcol=RED,items=["真实性 · 信息安全","你的决策权 · 平台合规"],bullet="",size=32,tsize=40)
 footer(im); save(im,"evolution")
 print("done")
+
+# ===== ip-video-prompt =====
+TEAL=(46,140,200)
+# 1 flow
+im=canvas(); header(im,"IP 视频导演 · 工作流程","ip-video-prompt　｜　IP 故事 → 分镜方案 → 你确认 → 生成 → 逐秒质检","工具",PH["系统"]); d=ImageDraw.Draw(im)
+steps=[("讲故事","你分享 IP 故事\n三视图 · 设定",LIGHT),("提炼","身份 · 反差\n高光时刻",WHITE),("角色分层","锚点：必须稳定\n表现层：主动变化",WHITE),
+       ("方案待确认稿","分镜表 · 提示词\n后期叠字清单",(255,236,200)),("你确认","不确认不生成",(255,250,215)),("生成 + 质检","逐秒审片 12 项\n输出素材日志",LIGHT)]
+x0=60; bw=270; gap=36; yb=250
+for i,(t,s,fc) in enumerate(steps):
+    x=x0+i*(bw+gap)
+    P=panel(bw,300,fill=fc,r=28,border=5); im.alpha_composite(P,(x,yb))
+    c=sticker_text(str(i+1),56,YEL,fp=BA,stroke=6,shadow=6); im.alpha_composite(c,(x+bw//2-c.width//2,yb-40))
+    d.text((x+bw/2,yb+80),t,font=font(ZC,38),fill=PUR,anchor="mm")
+    for j,l in enumerate(s.split("\n")): d.text((x+bw/2,yb+150+j*44),l,font=font(ZC,28),fill=INK,anchor="mm")
+    if i<5: arrow(d,x+bw+6,yb+150,x+bw+gap-2,yb+150,w=8,head=18)
+box(im,60,640,880,370,fill=WHITE,title="模式一 · 独立成片",items=["一条约 14 秒的完整 IP 视频","适合方向 A：起源故事","6–9 个节拍，结尾英雄定格 + 文字安全区","可以直接发布"],size=30)
+box(im,980,640,880,370,fill=(255,236,200),title="模式二 · PV 素材",tcol=ORA,items=["由 PV 素材阶段按镜头清单调用","分镜表多一列：PV 要用哪几秒","每个节拍能单独剪出来用","交素材日志：可用区间 / 废弃原因"],size=30)
+footer(im); save(im,"ipv-1-flow")
+
+# 2 text-carrier props
+im=canvas(); header(im,"文字安全：不画带字的东西","规则写了「不生成文字」还出乱码？因为故事里的道具本身就带字","防坑 F16",(220,70,70)); d=ImageDraw.Draw(im)
+rows=[("获奖","证书、奖状、牌匾","奖杯、奖牌、聚光灯、彩带"),("讲话、对白","对话气泡、字幕","张嘴口型 + 手势，后期配字"),
+      ("排名、比分","排行榜、记分牌","站上高台、发光、人群反应"),("地点","招牌、路牌、海报","建筑轮廓、色彩氛围"),("产品、游戏","游戏 UI、手机屏幕","角色在游戏世界里的动作")]
+cols=[(60,360,"故事里有",PUR,LIGHT),(440,700,"会被画成乱码",(220,70,70),(255,228,228)),(1160,700,"改成这样画",GRN,(225,245,230))]
+for cx,cw,t,tc,fc in cols:
+    P=panel(cw,90,fill=tc,r=24,border=5,shadow=7); im.alpha_composite(P,(cx,210)); d.text((cx+cw/2,255),t,font=font(ZC,40),fill=WHITE,anchor="mm")
+for i,(a,b,c) in enumerate(rows):
+    y=330+i*132
+    for (cx,cw,_,tc,fc),txt,mark in zip(cols,(a,b,c),("","✗ ","✓ ")):
+        P=panel(cw,110,fill=fc,r=22,border=4,shadow=6); im.alpha_composite(P,(cx,y))
+        mtext(d,(cx+cw/2,y+55),mark+txt,34,INK,anchor="mm")
+footer(im); save(im,"ipv-2-text-safety")
+
+# 3 editability timeline
+im=canvas(); header(im,"可剪辑性：PV 只用其中几秒","一条 14 秒的 AI 视频，PV 里可能只用 0.7 秒，要在生成前就规划好","防坑 F17",(220,70,70)); d=ImageDraw.Draw(im)
+X0,X1,Y=120,1800,330; sec=(X1-X0)/14
+d.text((X0,Y-100),"一条 AI 视频的时间轴（秒）",font=font(ZC,34),fill=PUR)
+beats=[(0,1.2,"入场"),(1.2,3,"追不上"),(3,4.6,"扑腾"),(4.6,6.5,"回头"),(6.5,8.3,"振翅起飞"),(8.3,9.0,"转场"),(9.0,9.7,"脸部特写"),(9.7,12.6,"落地"),(12.6,14,"定格")]
+for a,b,t in beats:
+    use = t in ("振翅起飞","脸部特写","定格"); bad = t=="转场"
+    fc = (255,210,63) if use else ((255,200,200) if bad else LIGHT)
+    d.rounded_rectangle((X0+a*sec+3,Y,X0+b*sec-3,Y+120),radius=14,fill=fc,outline=INK,width=4)
+    if b-a>=1: d.text((X0+(a+b)/2*sec,Y+60),t,font=font(ZC,26),fill=INK,anchor="mm")
+    elif t=="脸部特写": d.text((X0+(a+b)/2*sec,Y-24),t,font=font(ZC,28),fill=INK,anchor="mm")
+    else: d.text((X0+(a+b)/2*sec,Y+185),t,font=font(ZC,28),fill=(220,70,70),anchor="mm")
+for s_ in range(0,15,2):
+    d.text((X0+s_*sec,Y+140),str(s_),font=font(BA,28),fill=GREY,anchor="mm")
+lg=[((255,210,63),"PV 要用的秒段（分镜表里提前标出）"),((255,200,200),"变形转场 → 会产生糊帧，不能定格"),(LIGHT,"其余片段：备用")]
+for i,(c,t) in enumerate(lg):
+    d.rounded_rectangle((X0,Y+230+i*56,X0+40,Y+270+i*56),radius=8,fill=c,outline=INK,width=3); mtext(d,(X0+60,Y+228+i*56),t,30,INK)
+box(im,60,760,880,260,fill=(255,250,215),title="生成前",tcol=(150,110,0),items=["分镜表标出 PV 要用的秒段","节拍之间用硬切，不用变形溶解","要定格的表情留 ≥0.7 秒稳定画面"],size=30)
+box(im,980,760,880,260,fill=LIGHT,title="生成后：素材日志",items=["可用区间 · 废弃区间及原因","与故事是否一致","建议用在 PV 的哪个镜头"],size=30)
+footer(im); save(im,"ipv-3-editability")
+print("ipv done")
