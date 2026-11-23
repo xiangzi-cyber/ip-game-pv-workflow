@@ -34,6 +34,11 @@
 - 分段：[pv-00-brief](./skills/pv-00-brief/SKILL.md) · [pv-01-script](./skills/pv-01-script/SKILL.md) · [pv-02-lyrics](./skills/pv-02-lyrics/SKILL.md) · [pv-03-music](./skills/pv-03-music/SKILL.md) · [pv-04-footage](./skills/pv-04-footage/SKILL.md) · [pv-05-edit](./skills/pv-05-edit/SKILL.md) · [pv-06-brand](./skills/pv-06-brand/SKILL.md) · [pv-07-cover](./skills/pv-07-cover/SKILL.md) · [pv-08-release](./skills/pv-08-release/SKILL.md)
 - 每个分段完成后提交【阶段报告】，主导验收通过才进入下一阶段
 
+自进化：
+- [skills/pv-evolve](./skills/pv-evolve/SKILL.md)：读取运行记录、反馈、Issues，按证据门槛生成修改提案，经批准后合入
+- [evolution/](./evolution/)：运行记录与反馈收件箱 ｜ [CHANGELOG.md](./CHANGELOG.md) ｜ 当前版本见 [VERSION](./VERSION)
+- 外部建议：在 GitHub Issues 用「改进建议」「踩坑报告」模板提交
+
 模板：
 - [templates/Codex任务卡模板.md](./templates/Codex任务卡模板.md)
 - [templates/发布检查清单.md](./templates/发布检查清单.md)
