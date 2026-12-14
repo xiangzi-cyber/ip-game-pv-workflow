@@ -8,7 +8,7 @@
 
 **[在线玩《叠叠鸭科夫》](https://apiaoqzh.site/duckov/)** · [发给你的智能体](#发给你的智能体) · [小游戏工作台](https://github.com/xiangzi-cyber/duck-minigame-kit)
 
-**▶ 工作台页面：[叠叠鸭 · PV 宣传工作台](https://xiangzi.apiaoqzh.site/systems/diedieya-pv/)**
+**▶ 工作台介绍：[叠叠鸭 · PV 宣传工作台](https://xiangzi.apiaoqzh.site/systems/diedieya-pv/)**
 
 [![《叠叠鸭科夫》15 秒预告，点击看 B 站完整版](docs/media/pv-teaser.gif)](https://www.bilibili.com/video/BV1nKyYzWEJ6/)
 
