@@ -8,6 +8,8 @@
 
 **[在线玩《叠叠鸭科夫》](https://apiaoqzh.site/duckov/)** · [发给你的智能体](#发给你的智能体) · [小游戏工作台](https://github.com/xiangzi-cyber/duck-minigame-kit)
 
+**▶ 工作台页面：[叠叠鸭 · PV 宣传工作台](https://xiangzi.apiaoqzh.site/systems/diedieya-pv/)**
+
 [![《叠叠鸭科夫》15 秒预告，点击看 B 站完整版](docs/media/pv-teaser.gif)](https://www.bilibili.com/video/BV1nKyYzWEJ6/)
 
 **案例《叠叠鸭科夫》PV**：追不上的鸭子，成了主角。90 秒追鸭撤离，真人和 AI Agent 同榜。上图是 15 秒预告，**[点图看 B 站完整版](https://www.bilibili.com/video/BV1nKyYzWEJ6/)**。片中含 AI 生成画面和游戏实机画面演绎。
