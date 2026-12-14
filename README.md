@@ -1,10 +1,32 @@
-# IP 游戏宣传 PV 工作流
+[简体中文](README.md) · [English](README.en.md)
+
+# IP 游戏宣传 PV 工作台 · ip-game-pv-workflow
 
 **一个人 + 一群 AI，做出一支有品牌感的游戏宣传片。**
 
-这不是一份凭空写的模板。它来自《叠叠鸭科夫》PV 的完整制作过程：从写歌、生成音乐、AI 视频、游戏实机演绎，到剪辑、包装、B 站首发。过程中踩过的 24 个坑，每一个都变成了一条检查关卡。
+从写歌、生成音乐、AI 视频、游戏实机演绎，到剪辑、包装、B 站首发，《叠叠鸭科夫》PV 的整条制作过程都在这里。过程中踩过的 24 个坑，每一个都变成了一条检查关卡。
 
-当前版本：v1.5.0 ｜ 作者：小金鱼箱子
+**[在线玩《叠叠鸭科夫》](https://apiaoqzh.site/duckov/)** · [发给你的智能体](#发给你的智能体) · [小游戏工作台](https://github.com/xiangzi-cyber/duck-minigame-kit)
+
+[![《叠叠鸭科夫》15 秒预告，点击看 B 站完整版](docs/media/pv-teaser.gif)](https://www.bilibili.com/video/BV1nKyYzWEJ6/)
+
+**案例《叠叠鸭科夫》PV**：追不上的鸭子，成了主角。90 秒追鸭撤离，真人和 AI Agent 同榜。上图是 15 秒预告，**[点图看 B 站完整版](https://www.bilibili.com/video/BV1nKyYzWEJ6/)**。片中含 AI 生成画面和游戏实机画面演绎。
+
+## 发给你的智能体
+
+把这段话发给你平时用的智能体（Claude、Codex、Cursor 等）：
+
+> 请从 https://github.com/xiangzi-cyber/ip-game-pv-workflow 安装 ip-game-pv-guide，带我给我的游戏做一支宣传 PV。先问我讲谁的故事、那一刻的真实感受、看完要观众做什么、发哪个平台、多长；每个阶段过了关卡再往下走。
+
+项目采用 Agent Skills 格式，也可以用命令安装：
+
+```sh
+npx skills add xiangzi-cyber/ip-game-pv-workflow --skill ip-game-pv-guide
+```
+
+有文件和终端能力的智能体，也可以直接读 [`skills/ip-game-pv-guide/SKILL.md`](./skills/ip-game-pv-guide/SKILL.md)。
+
+当前版本：见 `VERSION` ｜ 作者：小金鱼箱子
 
 ---
 
@@ -120,3 +142,9 @@
 ---
 
 有建议或者踩了新坑？欢迎在 Issues 里用「改进建议」或「踩坑报告」模板提交。
+
+---
+
+制作人 **小金鱼箱子**。「叠叠鸭」是原创 IP，© 罗旭清，作品登记号 鲁作登字-2026-F-00562937。姊妹项目：[叠叠鸭小游戏工作台](https://github.com/xiangzi-cyber/duck-minigame-kit)。
+
+**许可**：允许个人学习、研究和非商业分享；**商业使用须事先取得作者书面授权**；叠叠鸭的名字和形象不在许可范围内。详见 [LICENSE](./LICENSE)。
