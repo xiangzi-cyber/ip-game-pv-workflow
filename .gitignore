@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.psd
+.DS_Store
+.env
